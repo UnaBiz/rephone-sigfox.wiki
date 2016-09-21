@@ -9,6 +9,7 @@ About the RePhone Create Kit, which contains the Xadow GSM+BLE module (MediaTek 
 
 About the Snootlab TD1208R Breakout:
 * http://snootlab.com/lang-en/snootlab-shields/962-breakout-td1208-connectivity-1-year-accessories-en.html
+* http://snootlab.com/attachment.php?id_attachment=229
 * http://rfmodules.td-next.com/modules/td1208r/
 * https://s3-eu-west-1.amazonaws.com/assetstdnext/download/TD120xR+Datasheet+rev1.2.pdf
 * https://s3-eu-west-1.amazonaws.com/assetstdnext/download/TDnext+RF+Modules+Reference+Manual+rev2.0.pdf
