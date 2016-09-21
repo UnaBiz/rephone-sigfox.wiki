@@ -32,6 +32,10 @@ Follow the instructions here to install the Eclipse IDE for RePhone and flash th
 
 http://wiki.seeedstudio.com/wiki/Eclipse_IDE_for_RePhone_Kit
 
-Compile the code in this repo as run-uart.vxp and copy to RePhone.
+Compile the code in the run-uart folder in this repo into run-uart.vxp. Copy to RePhone and reboot.
+
+The main program is here:
+
+https://github.com/UnaBiz/rephone-sigfox/blob/master/run-uart/main.c
 
 ![](https://github.com/UnaBiz/rephone-sigfox/blob/master/images/device.png)
