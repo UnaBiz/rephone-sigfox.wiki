@@ -28,4 +28,10 @@ http://wiki.seeedstudio.com/wiki/Xadow_GSM_Breakout
 * Connect `5C - 2V8` (2.8V) to TD1208R `VDD`
 * Connect `6E - GND` to TD1208R `GND`
 
+Follow the instructions here to install the Eclipse IDE for RePhone and flash the RePhone:
+
+http://wiki.seeedstudio.com/wiki/Eclipse_IDE_for_RePhone_Kit
+
+Compile the code in this repo as run-uart.vxp and copy to RePhone.
+
 ![](https://github.com/UnaBiz/rephone-sigfox/blob/master/images/device.png)
