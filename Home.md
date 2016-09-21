@@ -23,10 +23,10 @@ http://wiki.seeedstudio.com/wiki/Xadow_GSM_Breakout
 
 ![](http://wiki.seeedstudio.com/images/a/a4/GSM_Breakout_for_Eclipse_IDE.png)
 
-(0) Connect MT2502A `5A - UART1_RX` to TD1208R `18 - TX`
-(0) Connect MT2502A `6A - UART1_TX` to TD1208R `19 - RX`
-(0) Connect MT2502A `5C - 2V8` (2.8V) to TD1208R `VDD / 3V3`
-(0) Connect MT2502A `6E - GND` to TD1208R `GND`
+0. Connect MT2502A `5A - UART1_RX` to TD1208R `18 - TX`
+0. Connect MT2502A `6A - UART1_TX` to TD1208R `19 - RX`
+0. Connect MT2502A `5C - 2V8` (2.8V) to TD1208R `VDD / 3V3`
+0. Connect MT2502A `6E - GND` to TD1208R `GND`
 
 Follow the instructions here to install the Eclipse IDE for RePhone and flash the RePhone:
 
