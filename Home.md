@@ -32,7 +32,7 @@ Follow the instructions here to install the Eclipse IDE for RePhone and flash th
 
 http://wiki.seeedstudio.com/wiki/Eclipse_IDE_for_RePhone_Kit
 
-Compile the code in the run-uart folder in this repo into run-uart.vxp. Copy to RePhone and reboot.
+Compile the code in the run-uart folder in this repo into run-uart.vxp. Copy to RePhone and reboot.  The RePhone LED will slowly change between green and blue every 5 seconds.
 
 The main program is here:
 
