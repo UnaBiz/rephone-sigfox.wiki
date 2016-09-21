@@ -13,6 +13,8 @@ About the Snootlab TD1208R Breakout:
 * https://s3-eu-west-1.amazonaws.com/assetstdnext/download/TD120xR+Datasheet+rev1.2.pdf
 * https://s3-eu-west-1.amazonaws.com/assetstdnext/download/TDnext+RF+Modules+Reference+Manual+rev2.0.pdf
 
+The MT2502A exposes a UART at 2.8V, which should work with the TD1208R UART that supports max 3.3V.  Only 4 connections need to be made on the TD1208R: `TX, RX, VDD, GND`.
+
 Connect the Xadow GSM+BLE (MT2502A) to the Xadow GSM Breakout (mini prototype board for accessing the MT2502A pins) as follows:
 
 http://wiki.seeedstudio.com/wiki/Xadow_GSM_Breakout
