@@ -28,3 +28,4 @@ http://wiki.seeedstudio.com/wiki/Xadow_GSM_Breakout
 * Connect `5C - 2V8` (2.8V) to TD1208R `VDD`
 * Connect `6E - GND` to TD1208R `GND`
 
+![](https://github.com/UnaBiz/rephone-sigfox/blob/master/images/device.png)
