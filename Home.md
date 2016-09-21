@@ -1,5 +1,3 @@
-Welcome to the rephone-sigfox wiki!
-
 # Connecting the RePhone (MediaTek MT2502A) to SIGFOX module (Snootlab TD1208R Breakout)
 
 Connect the Xadow GSM+BLE (MT2502A) to the Xadow GSM Breakout (mini prototype board for accessing the MT2502A pins) as follows:
